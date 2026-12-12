@@ -131,6 +131,3 @@ npm run dev
 # Stop database: docker-compose down
 ```
 
-## 📝 AI-Assisted Development
-
-This project was developed with AI assistance. All prompts and interactions are documented in the `prompts/` directory as requested in the assignment requirements.
